@@ -42,7 +42,7 @@ jobs:
         uses: Swatinem/rust-cache@v2
 
       - name: Install just
-        uses: extractions/setup-just@v2
+        uses: extractions/setup-just@v4
 
       - name: Install ecosystem tools (pinned)
         run: cargo install --locked specodelic@0.10.0 espectacular@0.9.3
